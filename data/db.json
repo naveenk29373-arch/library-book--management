@@ -1,0 +1,67 @@
+{
+  "books": [
+    {
+      "id": "1vhpbyzg",
+      "isbn": "9780141439600",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "cover": "",
+      "copies": 2,
+      "available": 1,
+      "shelf": "Fiction — A"
+    },
+    {
+      "id": "z17q46s3",
+      "isbn": "9780451524935",
+      "title": "1984",
+      "author": "George Orwell",
+      "cover": "",
+      "copies": 3,
+      "available": 3,
+      "shelf": "Fiction — O"
+    },
+    {
+      "id": "gaxtnh34",
+      "isbn": "9788172234981",
+      "title": "The God of Small Things",
+      "author": "Arundhati Roy",
+      "cover": "",
+      "copies": 1,
+      "available": 0,
+      "shelf": "Fiction — R"
+    }
+  ],
+  "issues": [
+    {
+      "id": "hmmf8mlr",
+      "bookId": "1vhpbyzg",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "memberName": "Priya Shah",
+      "memberEmail": "priya.shah@example.com",
+      "issueDate": "2026-07-04",
+      "dueDate": "2026-07-18",
+      "returnDate": null,
+      "fine": 0,
+      "finePaid": false
+    },
+    {
+      "id": "3zegffxk",
+      "bookId": "gaxtnh34",
+      "title": "The God of Small Things",
+      "author": "Arundhati Roy",
+      "memberName": "Ravi Kumar",
+      "memberEmail": "ravi.kumar@example.com",
+      "issueDate": "2026-06-19",
+      "dueDate": "2026-07-03",
+      "returnDate": null,
+      "fine": 0,
+      "finePaid": false
+    }
+  ],
+  "settings": {
+    "libraryName": "Riverside Community Library",
+    "fineRate": 5,
+    "loanDays": 14
+  }
+}
